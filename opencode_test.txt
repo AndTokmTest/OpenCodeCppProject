@@ -1,0 +1,3 @@
+OpenCode Git Integration Test
+Branch: feature/opencode-test
+Status: modified
