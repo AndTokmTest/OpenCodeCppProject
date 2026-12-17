@@ -15,6 +15,10 @@ namespace calculator
 {
     int divide(const int a, const int b)
     {
+        if (b == 0) {
+            std::cout << "Division by zero is not allowed" << std::endl;
+        }
+
         return a / b;
     }
 }
